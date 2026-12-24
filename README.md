@@ -31,7 +31,7 @@ The pair is compatible up to and including this value. The converse proves that 
 
 ## What changes with a tolerance?
 
-For any fixed positive allowance in visibility, **one bit per setting eventually suffices**, even along prime dimensions. The best binary threshold exceeds the full one by at least order $`d^{-1/4}`$ and at most order $`(\log d/d)^{1/4}`$. Giving one setting a third outcome reduces the upper bound to order $`\sqrt{\log d/d}`$. These estimates concern additive error. They leave a logarithmic gap in the binary rate.
+For any fixed positive allowance in visibility, **one bit per setting eventually suffices**, even along prime dimensions. The best binary threshold exceeds the full one by at least order $`d^{-1/4}`$ and at most order $`(\log d/d)^{1/4}`$. Giving one setting a third outcome reduces the upper bound to order $`\sqrt{\log d/d}`$. At an additive allowance of $`d^{-1/3}`$, the minimum larger alphabet is therefore exactly three for all sufficiently large dimensions. The general bounds leave a logarithmic gap in the binary rate.
 
 ## Reading routes
 
