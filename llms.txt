@@ -1,0 +1,20 @@
+# Fourier measurement compression
+
+How many different values must each detector report to retain the critical visibility for joint measurability? The cost is the larger alphabet. One fixed classical channel per setting processes the noisy fine outcomes, without postselection or a side record.
+
+## Reader routes
+
+- [Overview](README.md) gives the answer, the nine-pixel example and the effect of tolerance.
+- [Learning bridge](learning/BRIDGE.md) connects the review to the example and explains why the wrong pair of frequency lights fails.
+- [Milestones](learning/MILESTONES.md) covers background in M01–M10, exactness in M11–M23 and approximation in M24–M30.
+
+## Authoritative arguments
+
+- [Model](science/model.md) defines the finite abelian Fourier pair, noise before reporting, the known full threshold, the parent and the phase report.
+- [Converse](science/converse.md) handles stochastic channels, excludes binary pairs above two dimensions and forces at least the least prime divisor on one setting. The exact cost is two for d=2 and max(3,p) otherwise, where p is the least prime divisor of d.
+- [Tolerance](science/tolerance.md) bounds the additive shift uniformly for large dimensions. One bit per setting suffices for fixed positive tolerance. Tolerance d^(-1/3) eventually requires and permits three labels on the larger setting. The general binary rate has a logarithmic gap.
+- [Prior work](references/RELATED_WORK.md) and [bibliography](references/references.bib) distinguish the inherited threshold, coherence and biased-noise bounds from the reporting results.
+
+## Reproduction
+
+Follow [verification](verification/README.md) for the standard-library tests and optional NumPy checks. The finite checks illustrate the proofs. Do not interpret the results as reducing the fine detector size, recovering all its data, bounding sample complexity or covering arbitrary unbiased bases.
