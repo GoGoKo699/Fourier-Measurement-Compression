@@ -55,7 +55,7 @@ For the last step, the norm of $`J^{1/2}(I-S)J^{1/2}`$ equals that of $`(I-S)J(I
 
 ```math
 \eta(1+c)-1+w(a+b)\le\frac{w(a+b)}{1-c}.
-\tag{1}
+\qquad(1)
 ```
 
 We want high overlap and little added noise, but $`c=1`$ defeats this argument. For a subgroup and its annihilator the projections actually commute. The frequency projector averages over translates within each subgroup coset and hence preserves the subgroup and its complement.

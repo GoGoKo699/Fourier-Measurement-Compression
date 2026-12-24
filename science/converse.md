@@ -56,7 +56,7 @@ For example, the sum of $`\overline{\chi_y(x)} f_y`$ over $`y`$ is $`s e_x`$. Th
 Put $`A_x=U_x+N`$ and $`B_y=V_y+M`$. These auxiliary operators are Hermitian and constant on bins. They need not be positive. The crucial identity is
 
 ```math
-B_y e_x=H_{xy}e_x=-\overline{\chi_y(x)} A_x f_y. \tag{1}
+B_y e_x=H_{xy}e_x=-\overline{\chi_y(x)} A_x f_y. \qquad(1)
 ```
 
 In particular $`\langle e_x|B_y|e_x\rangle\ge0`$. Yet the sum of $`\langle f_y|B_y|f_y\rangle`$ over all $`y`$ equals $`\mathrm{Tr}(M+N)\lt0`$. We will show that two small alphabets make this impossible.
@@ -81,7 +81,7 @@ Apply the replacement twice. For $`h=m-n`$ it translates **all three** indices b
 This identity holds for every pair of difference $`h`$ with the same first index. Since $`1\le a-b\lt p`$, the difference is coprime to the order of $`h`$. Iteration therefore proves
 
 ```math
-F(y,m,n)=F(y,m+h,n+h). \tag{2}
+F(y,m,n)=F(y,m+h,n+h). \qquad(2)
 ```
 
 The zero difference is automatic. To transfer (2) to position, expand the matrix element $`B_y[u,x]`$ in that basis as
